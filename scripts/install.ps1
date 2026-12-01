@@ -21,12 +21,12 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
-$srcExe = Join-Path $here 'clack-clack.exe'
+$srcExe = Join-Path $here '天选姬桌宠.exe'
 $srcDll = Join-Path $here 'WebView2Loader.dll'
 $srcIco = Join-Path $here 'tianxuanji.ico'
 
 if (-not (Test-Path -LiteralPath $srcExe)) {
-    Write-Host '没找到 clack-clack.exe —— 请先完整解压，再把脚本放到解压后的文件夹里运行。' -ForegroundColor Red
+    Write-Host '没找到 天选姬桌宠.exe —— 请先完整解压，再把脚本放到解压后的文件夹里运行。' -ForegroundColor Red
     Read-Host '按回车退出'
     exit 1
 }
@@ -42,7 +42,7 @@ if ([string]::IsNullOrWhiteSpace($Dest)) {
 $Dest = [System.IO.Path]::GetFullPath($Dest)
 
 # 已经在运行就先停掉，避免覆盖 exe 失败
-$running = Get-Process -Name 'clack-clack' -ErrorAction SilentlyContinue
+$running = Get-Process -Name '天选姬桌宠' -ErrorAction SilentlyContinue
 if ($running) {
     Write-Host '检测到桌宠正在运行，先关闭再更新…'
     $running | Stop-Process -Force
@@ -58,7 +58,7 @@ foreach ($extra in @('使用说明.md', '创建桌面快捷方式.ps1')) {
     if (Test-Path -LiteralPath $p) { Copy-Item -LiteralPath $p -Destination $Dest -Force }
 }
 
-$exe = Join-Path $Dest 'clack-clack.exe'
+$exe = Join-Path $Dest '天选姬桌宠.exe'
 $ico = Join-Path $Dest 'tianxuanji.ico'
 
 # 桌面快捷方式

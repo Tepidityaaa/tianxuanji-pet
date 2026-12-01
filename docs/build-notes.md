@@ -4,7 +4,7 @@
 
 ## 原理
 
-1. `clack-clack.exe` 是 Tauri 应用，前端资源（`index.js`、`index.css`、`index.html`、`settings-*.js`、i18n 等）以 **Brotli 压缩数据** 内嵌在 PE 文件的资源区，通过一组“胖指针”（指针 + 长度）引用。
+1. 程序主体是 Tauri 应用，前端资源（`index.js`、`index.css`、`index.html`、`settings-*.js`、i18n 等）以 **Brotli 压缩数据** 内嵌在 PE 文件的资源区，通过一组“胖指针”（指针 + 长度）引用。
 2. 我们在 PE 末尾新增一个数据节 `.txui`，按 16 字节对齐顺序排布所有定制资源，然后改写原有胖指针，让程序读取新节里的数据。
 3. 主渲染层被整体重写（`patch_renderer.py`），界面主题、菜单、设置面板由另外 6 个资源（CSS、i18n、settings 面板、settings 主逻辑、两个 HTML）分别替换。
 
@@ -17,7 +17,7 @@ compress_custom.js     # Brotli 压缩上述 7 个资源
 pack_pe.py             # 写入 .txui 节并改写胖指针，输出新 exe
 ```
 
-产物只有 `clack-clack.exe` 一个文件发生变化；运行期还需要同目录的 `WebView2Loader.dll`。
+产物只有主程序一个文件发生变化；运行期还需要同目录的 `WebView2Loader.dll`。
 
 ## 关键坐标（画布逻辑尺寸 564×480）
 

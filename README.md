@@ -10,7 +10,7 @@
 
 ## 下载
 
-到 [Releases](../../releases) 页面下载 `tianxuanji-pet-0.2.37-portable.zip`（即《天选姬桌宠 0.2.37 便携版》），解压后双击 `clack-clack.exe` 即可，无需安装。
+到 [Releases](../../releases) 页面下载 `tianxuanji-pet-0.2.37-portable.zip`（即《天选姬桌宠 0.2.37 便携版》），解压后双击 `天选姬桌宠.exe` 即可，无需安装。
 
 > 附件名用英文是因为 GitHub 会自动剔除 Release 附件名里的非 ASCII 字符，中文名会被吞掉。
 
@@ -18,7 +18,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `clack-clack.exe` | 主程序，人物素材与界面资源全部内嵌 |
+| `天选姬桌宠.exe` | 主程序，人物素材与界面资源全部内嵌 |
 | `WebView2Loader.dll` | 运行库加载器，必需 |
 | `install.ps1` | 一键安装：复制到 `%LOCALAPPDATA%\TianxuanjiPet`、建桌面快捷方式、自动启动 |
 | `创建桌面快捷方式.ps1` | 只想建快捷方式、不想挪文件时用 |
@@ -41,7 +41,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 **方式二：免安装**
 
-直接双击 `clack-clack.exe` 就能跑，整个文件夹放哪都行。
+直接双击 `天选姬桌宠.exe` 就能跑，整个文件夹放哪都行。
 
 **让 AI 助手代装**
 
