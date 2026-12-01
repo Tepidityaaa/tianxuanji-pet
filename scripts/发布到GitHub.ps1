@@ -34,7 +34,7 @@ if (Test-GitHub) {
             $UserName = $me.login
         }
         Write-Host "GitHub 用户：$UserName"
-        $body = @{ name = $RepoName; private = [bool]$Private; description = "天选姬主题桌宠，基于 Chingyim/Clack-Clack 0.2.37 改造" } | ConvertTo-Json
+        $body = @{ name = $RepoName; private = [bool]$Private; description = "天选姬桌宠 — Windows 桌面宠物（免安装）" } | ConvertTo-Json
         try {
             $repo = Invoke-RestMethod -Uri "https://api.github.com/user/repos" -Method Post -Headers $headers -Body $body -ContentType "application/json" -TimeoutSec 30
             Write-Host "已创建仓库：$($repo.html_url)"
