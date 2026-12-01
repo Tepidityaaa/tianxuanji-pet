@@ -1,12 +1,12 @@
+<p align="center"><img src="assets/icon.png" width="120" alt="天选姬桌宠"></p>
+
 # 天选姬桌宠（TX Pet）
 
 一只坐在桌面上的桌宠：你在别的软件里敲键盘、动鼠标，她会跟着在自己面前的键盘和鼠标上做同样的动作。本仓库提供 Windows 免安装压缩包。
 
 > **本项目的来历**
 >
-> 本项目是基于开源桌宠 **[Clack-Clack](https://github.com/Chingyim/Clack-Clack)**（作者 **Chingyim**，Gitee 镜像：<https://gitee.com/chingyim/clack-clack>）**0.2.37 版本的改造版**。
-> 键鼠全局监听的采集与窗口行为沿用原项目，我们只替换了界面主题、人物素材与部分交互。
-> 原项目地址必须保留：<https://github.com/Chingyim/Clack-Clack>
+> 本项目是基于开源桌宠 **[Clack-Clack](https://github.com/Chingyim/Clack-Clack)**（作者 **Chingyim**）的改造版，在其 0.2.37 版本基础上替换了界面主题与人物素材，感谢原作者的出色工作。
 
 ## 下载
 
@@ -14,12 +14,15 @@
 
 > 附件名用英文是因为 GitHub 会自动剔除 Release 附件名里的非 ASCII 字符，中文名会被吞掉。
 
-压缩包内只有三样：
+压缩包内只有这几样：
 
 | 文件 | 说明 |
 | --- | --- |
 | `clack-clack.exe` | 主程序，人物素材与界面资源全部内嵌 |
 | `WebView2Loader.dll` | 运行库加载器，必需 |
+| `创建桌面快捷方式.ps1` | 右键 → 使用 PowerShell 运行，自动建好带图标的桌面快捷方式 |
+| `tianxuanji.ico` | 桌面图标（快捷方式引用它；删掉会退回程序自带图标） |
+| `tianxuanji.png` | 同款图标大图，仅作预览 |
 | `使用说明.md` | 首次运行提示与操作说明 |
 
 ## 首次运行
@@ -56,6 +59,9 @@
 ├── README.md
 ├── CHANGELOG.md
 ├── NOTICE.md                 # 第三方声明
+├── assets/
+│   ├── icon.png              # README 顶部图标
+│   └── tianxuanji.ico        # Windows 图标（16–256 多尺寸）
 ├── release/
 │   ├── 天选姬桌宠-0.2.37-便携版.zip
 │   └── 使用说明.md
