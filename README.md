@@ -45,7 +45,11 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 **让 AI 助手代装**
 
-可以直接把这段话发给支持操作电脑的 AI：下载本仓库 Releases 里的 `tianxuanji-pet-0.2.37-portable.zip`，解压后运行其中的 `install.ps1`，告诉我安装路径和启动方式。首次启动如果弹出「已保护你的电脑」，需要你本人点「更多信息 → 仍要运行」。
+把下面这一句话发给能操作电脑的 AI 助手即可：
+
+> 请帮我安装天选姬桌宠：下载 https://github.com/Tepidityaaa/tianxuanji-pet/releases/latest/download/tianxuanji-pet-0.2.37-portable.zip ，解压后在该目录用 PowerShell 运行 `powershell -ExecutionPolicy Bypass -File .\install.ps1`，装完把安装路径和启动方式告诉我。
+
+首次启动如果弹出「已保护你的电脑」，需要你本人点「更多信息 → 仍要运行」（程序未做代码签名，AI 无法代点）。
 
 ## 首次运行
 
