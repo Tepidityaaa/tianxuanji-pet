@@ -10,7 +10,9 @@
 
 ## 下载
 
-到 [Releases](../../releases) 页面下载 `天选姬桌宠-0.2.37-便携版.zip`，解压后双击 `clack-clack.exe` 即可，无需安装。
+到 [Releases](../../releases) 页面下载 `tianxuanji-pet-0.2.37-portable.zip`（即《天选姬桌宠 0.2.37 便携版》），解压后双击 `clack-clack.exe` 即可，无需安装。
+
+> 附件名用英文是因为 GitHub 会自动剔除 Release 附件名里的非 ASCII 字符，中文名会被吞掉。
 
 压缩包内只有三样：
 
