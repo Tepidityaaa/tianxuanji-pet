@@ -6,7 +6,7 @@
 
 > **本项目的来历**
 >
-> 本项目是基于开源桌宠 **[Clack-Clack](https://github.com/Chingyim/Clack-Clack)**（作者 **Chingyim**）的改造版，在其 0.2.37 版本基础上替换了界面主题与人物素材，感谢原作者的出色工作。
+> 本项目是基于开源桌宠 **[Clack-Clack](https://github.com/Chingyim/Clack-Clack)**（作者 **Chingyim**）的改造版，感谢原作者的出色工作。
 
 ## 下载
 
@@ -20,10 +20,32 @@
 | --- | --- |
 | `clack-clack.exe` | 主程序，人物素材与界面资源全部内嵌 |
 | `WebView2Loader.dll` | 运行库加载器，必需 |
-| `创建桌面快捷方式.ps1` | 右键 → 使用 PowerShell 运行，自动建好带图标的桌面快捷方式 |
+| `install.ps1` | 一键安装：复制到 `%LOCALAPPDATA%\TianxuanjiPet`、建桌面快捷方式、自动启动 |
+| `创建桌面快捷方式.ps1` | 只想建快捷方式、不想挪文件时用 |
 | `tianxuanji.ico` | 桌面图标（快捷方式引用它；删掉会退回程序自带图标） |
 | `tianxuanji.png` | 同款图标大图，仅作预览 |
 | `使用说明.md` | 首次运行提示与操作说明 |
+
+## 安装
+
+**方式一：一键安装（推荐）**
+
+解压后在该文件夹里打开 PowerShell，执行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+默认装到 `%LOCALAPPDATA%\TianxuanjiPet`，并在桌面建好带图标的「天选姬桌宠」快捷方式，装完自动启动。
+可选参数：`-Dest <路径>` 换安装目录、`-AutoStart` 开机自启、`-NoLaunch` 装完不启动、`-NoShortcut` 不建快捷方式。
+
+**方式二：免安装**
+
+直接双击 `clack-clack.exe` 就能跑，整个文件夹放哪都行。
+
+**让 AI 助手代装**
+
+可以直接把这段话发给支持操作电脑的 AI：下载本仓库 Releases 里的 `tianxuanji-pet-0.2.37-portable.zip`，解压后运行其中的 `install.ps1`，告诉我安装路径和启动方式。首次启动如果弹出「已保护你的电脑」，需要你本人点「更多信息 → 仍要运行」。
 
 ## 首次运行
 
